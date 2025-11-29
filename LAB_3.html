@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Responsive Portfolio — Sathi Mondal</title>
+
+  <!-- Author: Sathi Mondal | Roll: 2501660017 | Date: 2025-11-23 -->
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER (Flexbox) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-mark">SM</span>
+        <div class="logo-text">
+          <div class="name">Sathi Mondal</div>
+          <div class="small">Roll: 2501660017</div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-btn" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO (Flexbox) -->
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 class="hero-title">Sathi Mondal — <span class="role animated">Full Stack Developer</span></h1>
+        <p class="lead">I create responsive, accessible websites using modern HTML, CSS (Flexbox & Grid) and JavaScript.</p>
+        <div class="cta">
+          <button class="btn btn-primary">Hire Me</button>
+          <a class="btn btn-ghost" href="#projects">View Projects</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- Replace with your image path if you have one -->
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop" alt="Profile placeholder">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="section-title">About</h2>
+      <p class="muted">I enjoy solving problems and building easy-to-use interfaces. I focus on clean design, performance and accessible markup.</p>
+    </section>
+
+    <!-- SKILLS (Grid) -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">HTML &amp; Semantic Markup</div>
+        <div class="skill-card">CSS (Flexbox &amp; Grid)</div>
+        <div class="skill-card">JavaScript (ES6+)</div>
+        <div class="skill-card">React</div>
+        <div class="skill-card">Node.js &amp; APIs</div>
+        <div class="skill-card">Git &amp; GitHub</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS (Grid) -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Personal Portfolio</h3>
+          <p class="muted">Responsive single page portfolio built with HTML & CSS — demonstrates layout, animations, and responsiveness.</p>
+          <div class="meta">
+            <span>HTML • CSS</span>
+            <a href="#" class="view">View →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h3>Todo App</h3>
+          <p class="muted">A simple CRUD todo app using localStorage (frontend demo).</p>
+          <div class="meta">
+            <span>JS • LocalStorage</span>
+            <a href="#" class="view">View →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h3>E-commerce UI</h3>
+          <p class="muted">Product listing & responsive grid with accessible components.</p>
+          <div class="meta">
+            <span>UI • Responsive</span>
+            <a href="#" class="view">View →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact</h2>
+      <p class="muted">This contact form is a front-end demo — connect to a backend or email service to handle submissions.</p>
+
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Demo: form submitted')">
+        <label>
+          <span class="label-text">Name</span>
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+
+        <label>
+          <span class="label-text">Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+
+        <label>
+          <span class="label-text">Message</span>
+          <textarea name="message" placeholder="Tell me about the project..." required></textarea>
+        </label>
+
+        <button class="btn btn-primary" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="copyright">© 2025 Sathi Mondal</div>
+      <div class="social-links">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.querySelector('.menu-btn');
+    const nav = document.querySelector('.main-nav');
+    btn.addEventListener('click', () => {
+      const shown = nav.style.display === 'flex';
+      nav.style.display = shown ? '' : 'flex';
+      btn.setAttribute('aria-expanded', !shown);
+    });
+  </script>
+</body>
+</html>
